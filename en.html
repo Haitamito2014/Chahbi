@@ -382,6 +382,15 @@ footer{background:#070f1f;color:var(--on-ink-soft);font-size:.86rem}
 a.mail{text-decoration:none;color:inherit}
 a.mail:hover{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
 
+/* Hero "why" panel (no numbered steps) */
+.why .why-list{display:grid;margin-top:30px;border-top:1px solid rgba(255,255,255,.16)}
+.why .why-item{padding:22px 0 20px;border-bottom:1px solid rgba(255,255,255,.12);position:relative}
+.why .why-item::before{content:"";position:absolute;left:0;top:-1px;width:28px;height:2px;background:var(--gold)}
+.why .why-item b{display:block;font-family:var(--display);font-weight:700;font-size:clamp(1.5rem,2.4vw,2rem);letter-spacing:-.02em;font-variation-settings:"wdth" 118;color:#fff;line-height:1}
+.why .why-item i{display:block;margin-top:6px;font-style:normal;font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.why .why-item span{display:block;margin-top:10px;font-family:var(--serif);font-style:italic;font-size:1.02rem;color:var(--on-ink-soft);line-height:1.4}
+.why .why-foot{margin-top:auto;padding-top:24px;font-size:.84rem;color:var(--on-ink-soft)}
+
 .util .wrap > span:first-child{display:flex;align-items:center;gap:18px}
 .lang{display:inline-flex;border:1px solid rgba(255,255,255,.22)}
 .lang a{padding:3px 9px;text-decoration:none;color:var(--on-ink-soft);font-weight:600;font-size:.72rem;letter-spacing:.1em}
@@ -461,16 +470,14 @@ a.mail:hover{text-decoration:underline;text-decoration-color:var(--gold);text-un
           <div><b>Bd Abdelmoumen</b><span>Casablanca</span></div>
         </div>
       </div>
-      <aside class="cycle" aria-labelledby="cycle-t">
-        <h2 id="cycle-t">Why Chahbi Advisory<small>One point of contact, one integrated offer.</small></h2>
-        <ol>
-          <li><div><b>A global view</b><span>Legal, tax, accounting, financial and organisational</span></div></li>
-          <li><div><b>Close support</b><span>A direct relationship with executives and investors</span></div></li>
-          <li><div><b>Practical solutions</b><span>Grounded in the company’s operational reality</span></div></li>
-          <li><div><b>Command of the issues</b><span>Financial reporting, compliance, decision support</span></div></li>
-          <li><div><b>Structured coordination</b><span>Banks, authorities, legal professionals</span></div></li>
-          <li><div><b>A lasting partnership</b><span>From first idea to growth</span></div></li>
-        </ol>
+      <aside class="cycle why" aria-labelledby="cycle-t">
+        <h2 id="cycle-t">Why Chahbi Advisory<small>One point of contact. One integrated offer.</small></h2>
+        <div class="why-list">
+          <div class="why-item"><b>Invest</b><i>with method</i><span>A clear view of the stakes, costs and obligations.</span></div>
+          <div class="why-item"><b>Set up</b><i>with confidence</i><span>One point of contact to coordinate your project.</span></div>
+          <div class="why-item"><b>Grow</b><i>sustainably</i><span>A partner from first idea to growth.</span></div>
+        </div>
+        <p class="why-foot">Accounting, audit, tax, finance and organisation, coordinated with duly authorised professionals.</p>
       </aside>
     </div>
   </section>
